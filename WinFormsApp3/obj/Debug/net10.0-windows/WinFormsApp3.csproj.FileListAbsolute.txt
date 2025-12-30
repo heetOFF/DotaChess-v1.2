@@ -1,0 +1,16 @@
+C:\Users\Минлин Михаил\Desktop\Курсовая\WinFormsApp3\WinFormsApp3\obj\Debug\net10.0-windows\DOTA_CHESS__release_v1._0_.Form1.resources
+C:\Users\Минлин Михаил\Desktop\Курсовая\WinFormsApp3\WinFormsApp3\obj\Debug\net10.0-windows\WinFormsApp3.csproj.GenerateResource.cache
+C:\Users\Минлин Михаил\Desktop\Курсовая\WinFormsApp3\WinFormsApp3\obj\Debug\net10.0-windows\WinFormsApp3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Минлин Михаил\Desktop\Курсовая\WinFormsApp3\WinFormsApp3\obj\Debug\net10.0-windows\WinFormsApp3.AssemblyInfoInputs.cache
+C:\Users\Минлин Михаил\Desktop\Курсовая\WinFormsApp3\WinFormsApp3\obj\Debug\net10.0-windows\WinFormsApp3.AssemblyInfo.cs
+C:\Users\Минлин Михаил\Desktop\Курсовая\WinFormsApp3\WinFormsApp3\obj\Debug\net10.0-windows\WinFormsApp3.csproj.CoreCompileInputs.cache
+C:\Users\Минлин Михаил\Desktop\Курсовая\WinFormsApp3\WinFormsApp3\bin\Debug\net10.0-windows\WinFormsApp3.exe
+C:\Users\Минлин Михаил\Desktop\Курсовая\WinFormsApp3\WinFormsApp3\bin\Debug\net10.0-windows\WinFormsApp3.deps.json
+C:\Users\Минлин Михаил\Desktop\Курсовая\WinFormsApp3\WinFormsApp3\bin\Debug\net10.0-windows\WinFormsApp3.runtimeconfig.json
+C:\Users\Минлин Михаил\Desktop\Курсовая\WinFormsApp3\WinFormsApp3\bin\Debug\net10.0-windows\WinFormsApp3.dll
+C:\Users\Минлин Михаил\Desktop\Курсовая\WinFormsApp3\WinFormsApp3\bin\Debug\net10.0-windows\WinFormsApp3.pdb
+C:\Users\Минлин Михаил\Desktop\Курсовая\WinFormsApp3\WinFormsApp3\obj\Debug\net10.0-windows\WinFormsApp3.dll
+C:\Users\Минлин Михаил\Desktop\Курсовая\WinFormsApp3\WinFormsApp3\obj\Debug\net10.0-windows\refint\WinFormsApp3.dll
+C:\Users\Минлин Михаил\Desktop\Курсовая\WinFormsApp3\WinFormsApp3\obj\Debug\net10.0-windows\WinFormsApp3.pdb
+C:\Users\Минлин Михаил\Desktop\Курсовая\WinFormsApp3\WinFormsApp3\obj\Debug\net10.0-windows\WinFormsApp3.genruntimeconfig.cache
+C:\Users\Минлин Михаил\Desktop\Курсовая\WinFormsApp3\WinFormsApp3\obj\Debug\net10.0-windows\ref\WinFormsApp3.dll
